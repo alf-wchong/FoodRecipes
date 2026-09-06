@@ -1,7 +1,7 @@
 # Singaporean Roast Meat Chilli Paste (烧腊辣椒酱) — Best Guess v1.0
 
 ## Flavour Target
-Thick, viscous, oily, deep dark red. Savoury, moderately spicy, slightly sweet, with a robust roasty depth. Served as a condiment alongside char siew, shio bahk, and roast duck.
+Thick, viscous, oily, deep dark red. Savoury, moderately spicy, slightly sweet, with a robust roasty depth. Served as a condiment alongside char siew, 燒肉, and roast duck.
 
 ---
 
@@ -12,17 +12,19 @@ Thick, viscous, oily, deep dark red. Savoury, moderately spicy, slightly sweet, 
 - 30g shallots (or 40g yellow onion), peeled and roughly chopped
 - 20g garlic (about 5–6 cloves), peeled
 - 15g shrimp skin / 虾皮 (papery dried shrimps), rinsed briefly
-- 1 tsp belacan (fermented shrimp paste) — about a 5g piece, toasted dry in a pan until fragrant before adding to the blender
+- 7½g belacan, toasted dry in a pan until fragrant before adding to the blender
+- ½ tbsp extra hot chili powder
 - 2–3 tbsp soaking water from the chillies (just enough to help blending)
 
 **For frying:**
-- 4–5 tbsp rendered lard drippings from roasting siu yoke
+- 4–5 tbsp rendered lard drippings from roasting 燒肉
 - (If you don't have enough lard drippings, top up with neutral oil — but lard is the priority)
 
 **Seasoning (add to taste during frying):**
 - 1½ tsp sugar (white granulated)
-- ¾ tsp salt
-- ½ tsp light soy sauce (optional — for a touch more seasoning depth)
+- ~¾ tsp salt~
+- 1 pinch MSG
+- ~½ tsp light soy sauce (optional — for a touch more seasoning depth)~
 
 ---
 
